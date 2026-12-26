@@ -32,10 +32,6 @@ My contributions have been merged into projects with **10k+ to 80k+ GitHub stars
 | [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15k+ |
 | [Canop/broot](https://github.com/Canop/broot) | 13k+ |
 | [vrtmrz/obsidian-livesync](https://github.com/vrtmrz/obsidian-livesync) | 13k+ |
-| [Far-Beyond-Pulsar/Pulsar-Native](https://github.com/Far-Beyond-Pulsar/Pulsar-Native) | 300+ |
-| [Scottcjn/rustchain-bounties](https://github.com/Scottcjn/rustchain-bounties) | 200+ |
-| [OmniLRS/OmniLRS](https://github.com/OmniLRS/OmniLRS) | 200+ |
-| [BhupinderSehjal/OpenLife](https://github.com/BhupinderSehjal/OpenLife) | OSS |
 
 
 ---

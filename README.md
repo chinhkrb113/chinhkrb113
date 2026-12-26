@@ -27,7 +27,7 @@ My contributions have been merged into projects with **10k+ to 80k+ GitHub stars
 |---|---:|
 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 88k+ | 
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53k+ | 
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 39k+ |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 42k+ |
 | [subquery/subql](https://github.com/subquery/subql) | 18k+ |
 | [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) | 15k+ |
 | [Canop/broot](https://github.com/Canop/broot) | 13k+ |
